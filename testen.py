@@ -61,7 +61,7 @@ def pruefen(datei, projekt, env):
 def main():
     a = argumente()
     if subprocess.run([sys.executable, "-m", "pytest", "--version"], capture_output=True).returncode:
-        sys.exit("pytest fehlt: python3 -m pip install pytest")
+        sys.exit("pytest fehlt. Zuerst: source .venv/bin/activate && pip install pytest")
     if not shutil.which("claude"):
         sys.exit("Claude Code fehlt: https://code.claude.com/docs")
     auftrag = next((HIER / "auftraege").glob(f"{a.aufgabe}-*.md"))

@@ -25,7 +25,7 @@ Gemessen auf einem MacBook Pro mit M1 Max und 64 GB, Zeit bis zur fertigen Lösu
 
 - Mac mit Apple-Chip. Getestet sind 64 GB Arbeitsspeicher, für weniger habe ich keine Messwerte.
 - 40 GB freier Speicherplatz
-- [Claude Code](https://code.claude.com/docs), Python 3 mit pytest (`python3 -m pip install pytest`) und [Homebrew](https://brew.sh)
+- [Claude Code](https://code.claude.com/docs), Python 3 und [Homebrew](https://brew.sh)
 
 ## Nachstellen
 
@@ -33,7 +33,9 @@ Gemessen auf einem MacBook Pro mit M1 Max und 64 GB, Zeit bis zur fertigen Lösu
 
 ```bash
 git clone https://github.com/require-gio/qwen4-lokal-testen.git
-cd qwen4-lokal-testen/projekt && python3 -m pytest -q; cd ..
+cd qwen4-lokal-testen
+python3 -m venv .venv && source .venv/bin/activate && pip install pytest
+(cd projekt && python3 -m pytest -q)
 ```
 
 **2. Modell laden und starten.** Nimm einen der beiden Wege.
@@ -62,7 +64,7 @@ ollama create qwen4-code -f Modelfile
 Das `Modelfile` stellt nur den Kontext auf 131.072 Token, der Standard war hier halb so groß.
 </details>
 
-**3. Aufgabe lösen lassen.** In einem neuen Fenster im Ordner `qwen4-lokal-testen`:
+**3. Aufgabe lösen lassen.** In einem neuen Fenster im Ordner `qwen4-lokal-testen`, dort zuerst `source .venv/bin/activate`:
 
 ```bash
 # Weg A
