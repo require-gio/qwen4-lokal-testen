@@ -1,0 +1,2 @@
+FROM qwen4:35b-a3b-dflash2-nvfp4
+PARAMETER num_ctx 131072

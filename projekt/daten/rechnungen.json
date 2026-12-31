@@ -1,0 +1,8 @@
+[
+  {"nummer": "R-1001", "kunde": "Bäckerei Sommer", "datum": "2026-11-02", "zahlungsziel_tage": 14, "skonto_prozent": 2.0, "skonto_tage": 7, "bezahlt_am": null,
+   "positionen": [{"text": "Ofen gewartet", "menge": 3.5, "einzelpreis": 68.0, "steuersatz": 19}, {"text": "Dichtung", "menge": 2, "einzelpreis": 14.95, "steuersatz": 19}]},
+  {"nummer": "R-1002", "kunde": "Buchladen Winter", "datum": "2026-11-20", "zahlungsziel_tage": 30, "skonto_prozent": 0.0, "skonto_tage": 0, "bezahlt_am": "2026-12-01",
+   "positionen": [{"text": "Fachbuch", "menge": 4, "einzelpreis": 24.9, "steuersatz": 7}]},
+  {"nummer": "R-1003", "kunde": "Bäckerei Sommer", "datum": "2026-12-10", "zahlungsziel_tage": 14, "skonto_prozent": 0.0, "skonto_tage": 0, "bezahlt_am": null,
+   "positionen": [{"text": "Notdienst", "menge": 1, "einzelpreis": 240.0, "steuersatz": 19}]}
+]

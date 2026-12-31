@@ -1,0 +1,1 @@
+Die Bäckerei Sommer hat Rechnung R-1001 am 09.11.2026 mit 312,42 € bezahlt. Unser Programm ordnet die Zahlung nicht zu, dabei hat die Kundin recht: 2 % Skonto auf den Rechnungsbetrag, zahlbar innerhalb von 7 Tagen ab Rechnungsdatum. Finde die Ursache und behebe sie. Ergänze Tests, die den Fehler abgedeckt hätten.

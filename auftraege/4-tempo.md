@@ -1,0 +1,1 @@
+`abgleich.zuordnen` braucht bei 20.000 Rechnungen und 20.000 Zahlungen viele Minuten. Mach es so schnell, dass das unter zwei Sekunden bleibt. Das Ergebnis muss in jedem Fall exakt gleich bleiben, auch bei doppelten Rechnungsnummern, mehreren Nummern in einem Verwendungszweck und Groß- und Kleinschreibung. Ergänze Tests.
