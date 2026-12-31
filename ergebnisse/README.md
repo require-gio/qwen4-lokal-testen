@@ -17,6 +17,7 @@ Gemessen am 30. und 31.12.2026 auf einem MacBook Pro (M1 Max, 64 GB, macOS 27.2.
 | 8-qwen-oq4e-sandbox | ja, 191 s | ja, 503 s | ja, 357 s | ja, 187 s | ja, 564 s | 5 von 5 |
 | 9-qwen-oq4e-standard-sandbox | ja, 190 s | ja, 255 s | ja, 301 s | ja, 848 s | ja, 249 s | 5 von 5 |
 | 10-ollama-nvfp4-zweiter-sandbox | ja, 293 s | ja, 315 s | ja, 267 s | ja, Zeitgrenze | ja, 220 s | 5 von 5 |
+| 11-qwen-oq4e-opencode | ja, 217 s | ja, 535 s | ja, 254 s | ja, Zeitgrenze | ja, 328 s | 5 von 5 |
 
 | Durchgang | Modell | Einstellung |
 |---|---|---|
@@ -27,6 +28,7 @@ Gemessen am 30. und 31.12.2026 auf einem MacBook Pro (M1 Max, 64 GB, macOS 27.2.
 | 6, 10 | `qwen4:35b-a3b-dflash2-nvfp4` in Ollama 0.40.26 | Voreinstellung, Kontext 131.072 Token, Sandbox |
 | 8 | `mlx-community/Qwen4-35B-A3B-oQ4e-mtp` in oMLX | mit Vorhersagemodell DFlash, Sandbox |
 | 9 | wie 8 | so wie in der Anleitung, Sandbox |
+| 11 | wie 8 | OpenCode 2.7.0 statt Claude Code, Sandbox von macOS |
 
 Die Durchgänge 3 bis 5 liefen mit DFlash. Zwei zusätzliche Läufe ohne DFlash (Aufgabe 3 und 5, Datei 7) zeigten dieselben langen Denkphasen, bei Aufgabe 5 galt dort eine Zeitgrenze von 7 Minuten.
 

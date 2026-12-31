@@ -17,7 +17,8 @@ Gemessen auf einem MacBook Pro mit M1 Max und 64 GB, Zeit bis zur fertigen Lösu
 
 \* Nach 20 Minuten abgebrochen, der Code war da beide Male schon richtig.
 
-- **Qwen 4 schafft es, braucht aber etwa fünfmal so lange** wie Claude.
+- **Qwen 4 schafft es, braucht aber deutlich länger:** in oMLX insgesamt etwa fünfmal, in Ollama sechs- bis neunmal so lange wie Claude.
+- **Es klappt auch in OpenCode.** Dort bestand Qwen 4 in oMLX ebenfalls alle fünf Aufgaben, in ähnlicher Zeit (ein Durchgang).
 - **Die Fassung des Modells entscheidet.** Mit `Qwen4-35B-A3B-4bit-text`, ebenfalls 4 Bit, waren es in drei Durchgängen jeweils nur 3 von 5. Das Modell dachte oft minutenlang nach, ohne Code zu schreiben.
 - **Vorsicht mit den Zahlen:** Es sind nur zwei Läufe je Aufgabe, und die Zeiten schwanken stark. Details und Rohwerte stehen in [`ergebnisse/`](ergebnisse/README.md).
 
