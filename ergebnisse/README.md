@@ -16,6 +16,7 @@ Gemessen am 30. und 31.12.2026 auf einem MacBook Pro (M1 Max, 64 GB, macOS 27.2.
 | 6-ollama-nvfp4-sandbox | ja, 198 s | ja, 713 s | ja, 551 s | ja, Zeitgrenze | ja, 341 s | 5 von 5 |
 | 8-qwen-oq4e-sandbox | ja, 191 s | ja, 503 s | ja, 357 s | ja, 187 s | ja, 564 s | 5 von 5 |
 | 9-qwen-oq4e-standard-sandbox | ja, 190 s | ja, 255 s | ja, 301 s | ja, 848 s | ja, 249 s | 5 von 5 |
+| 10-ollama-nvfp4-zweiter-sandbox | ja, 293 s | ja, 315 s | ja, 267 s | ja, Zeitgrenze | ja, 220 s | 5 von 5 |
 
 | Durchgang | Modell | Einstellung |
 |---|---|---|
@@ -23,7 +24,7 @@ Gemessen am 30. und 31.12.2026 auf einem MacBook Pro (M1 Max, 64 GB, macOS 27.2.
 | 3 | `mlx-community/Qwen4-35B-A3B-4bit-text` in oMLX | Voreinstellung, Befehle nur für Tests erlaubt |
 | 4 | wie 3 | Nachdenken „low“ und höchstens 4.000 Token je Antwort, Sandbox |
 | 5 | wie 3 | Nachdenken abgeschaltet, Sandbox. In Claude Code dachte das Modell trotzdem weiter |
-| 6 | `qwen4:35b-a3b-dflash2-nvfp4` in Ollama 0.40.26 | Voreinstellung, Kontext 131.072 Token, Sandbox |
+| 6, 10 | `qwen4:35b-a3b-dflash2-nvfp4` in Ollama 0.40.26 | Voreinstellung, Kontext 131.072 Token, Sandbox |
 | 8 | `mlx-community/Qwen4-35B-A3B-oQ4e-mtp` in oMLX | mit Vorhersagemodell DFlash, Sandbox |
 | 9 | wie 8 | so wie in der Anleitung, Sandbox |
 

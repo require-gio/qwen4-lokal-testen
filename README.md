@@ -8,18 +8,18 @@ Gemessen auf einem MacBook Pro mit M1 Max und 64 GB, Zeit bis zur fertigen Lösu
 
 | Aufgabe | Claude Opus | Qwen 4 in oMLX | Qwen 4 in Ollama |
 |---|---|---|---|
-| 1 Fehler finden | 30 und 32 s | 190 und 191 s | 198 s |
-| 2 Umbau auf Decimal | 93 und 95 s | 255 und 503 s | 713 s |
-| 3 Kontoauszug einlesen | 85 und 92 s | 301 und 357 s | 551 s |
-| 4 Langsamen Code beschleunigen | 83 und 89 s | 187 und 848 s | 1.201 s * |
-| 5 Mahnwesen bauen | 42 und 63 s | 249 und 564 s | 341 s |
-| **Bestanden** | **5 von 5, zweimal** | **5 von 5, zweimal** | **5 von 5, einmal** |
+| 1 Fehler finden | 30 und 32 s | 190 und 191 s | 198 und 293 s |
+| 2 Umbau auf Decimal | 93 und 95 s | 255 und 503 s | 315 und 713 s |
+| 3 Kontoauszug einlesen | 85 und 92 s | 301 und 357 s | 267 und 551 s |
+| 4 Langsamen Code beschleunigen | 83 und 89 s | 187 und 848 s | zweimal Zeitgrenze * |
+| 5 Mahnwesen bauen | 42 und 63 s | 249 und 564 s | 220 und 341 s |
+| **Bestanden** | **5 von 5, zweimal** | **5 von 5, zweimal** | **5 von 5, zweimal** |
 
-\* An der Zeitgrenze von 20 Minuten abgebrochen, der Code war da schon richtig.
+\* Nach 20 Minuten abgebrochen, der Code war da beide Male schon richtig.
 
 - **Qwen 4 schafft es, braucht aber etwa fünfmal so lange** wie Claude.
 - **Die Fassung des Modells entscheidet.** Mit `Qwen4-35B-A3B-4bit-text`, ebenfalls 4 Bit, waren es in drei Durchgängen jeweils nur 3 von 5. Das Modell dachte oft minutenlang nach, ohne Code zu schreiben.
-- **Vorsicht mit den Zahlen:** Es sind nur ein bis zwei Läufe je Aufgabe, und die Zeiten schwanken stark. Details und Rohwerte stehen in [`ergebnisse/`](ergebnisse/README.md).
+- **Vorsicht mit den Zahlen:** Es sind nur zwei Läufe je Aufgabe, und die Zeiten schwanken stark. Details und Rohwerte stehen in [`ergebnisse/`](ergebnisse/README.md).
 
 ## Das brauchst du
 
