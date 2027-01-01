@@ -1,0 +1,1 @@
+The change is complete, see `git diff`. Run `node scripts/check.mjs --fast` and fix only what it reports about the files we changed. Delete temporary files you created. Do not commit. Finish with `git status --short`.

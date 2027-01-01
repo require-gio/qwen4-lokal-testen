@@ -1,0 +1,4 @@
+The word lists are done, see `git diff`. Now add tests, and only in sidecar/tests/test_detection_suspicion.py: one for each phrase ("Beide Seiten" in a contract sentence, "Gehalt November", "Letzter Kauf") and one that shows a real name next to a phrase is still found. Look at the existing tests in that file and follow their style.
+
+Run only this file: cd sidecar && uv run --frozen pytest -q tests/test_detection_suspicion.py
+Stop when it passes.

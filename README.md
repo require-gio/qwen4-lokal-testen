@@ -2,6 +2,8 @@
 
 Kann ein kostenloses Modell auf einem MacBook von 2021 echte Programmierarbeit erledigen? Hier findest du fünf Aufgaben in bestehendem Code, automatische Prüfungen und ein Skript, mit dem du es auf deinem Mac selbst ausprobierst. Beide Modelle arbeiten in Claude Code, mit denselben Werkzeugen und Aufträgen.
 
+**Die vier Aufgaben an der echten App aus dem Video** findest du unter [unname](unname/README.md), mit allen Befehlen und den Aufträgen zum Kopieren.
+
 ## Ergebnis
 
 Gemessen auf einem MacBook Pro mit M1 Max und 64 GB, Zeit bis zur fertigen Lösung:
@@ -48,10 +50,10 @@ python3 -m venv .venv && source .venv/bin/activate && pip install pytest
 brew install --cask omlx
 brew install hf
 hf download mlx-community/Qwen4-35B-A3B-oQ4e-mtp --local-dir ~/.omlx/models/mlx-community/Qwen4-35B-A3B-oQ4e-mtp
-omlx serve --hot-cache-max-size 6GB --paged-ssd-cache-max-size 20GB
+omlx serve --hot-cache-max-size 2GB --paged-ssd-cache-max-size 20GB
 ```
 
-Das Fenster offen lassen. Die letzte Zeile begrenzt den Zwischenspeicher, sonst belegt er bis zu 100 GB.
+Das Fenster offen lassen. Die letzte Zeile begrenzt den Zwischenspeicher, sonst belegt er bis zu 100 GB auf der Festplatte. Meldet oMLX `process memory limit exceeded`, schließe andere große Programme oder starte den Server zusätzlich mit `--memory-guard aggressive`. Das hat hier bei vielen offenen Programmen geholfen.
 </details>
 
 <details>

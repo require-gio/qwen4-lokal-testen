@@ -1,0 +1,5 @@
+Change only stopwords/de_business.txt and stopwords/de_label_words.txt. No tests yet, no other files. This is the plan we agreed on:
+
+unname marks three everyday German phrases as people: "Beide Seiten" in a contract sentence, the bank statement line "Gehalt November" and the column heading "Letzter Kauf". They should stay readable. Add whole phrases to de_business.txt instead of single words, because Seiten, November and Kauf are surnames too; you do not need to read any code for this.
+
+Show me the diff and stop.

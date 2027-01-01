@@ -1,0 +1,5 @@
+Do not change any file yet. Only read stopwords/README.md and search the lists stopwords/de_business.txt and stopwords/de_label_words.txt.
+
+unname marks three everyday German phrases as people: "Beide Seiten" in a contract sentence, the bank statement line "Gehalt November" and the column heading "Letzter Kauf". They should stay readable.
+
+Tell me in at most 10 lines: which list does each phrase belong in, which exact lines do you want to add, and which of these words are also surnames? A missed real name is worse than one question too many. Then stop.
